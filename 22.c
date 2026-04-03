@@ -1,0 +1,15 @@
+#include<stdio.h>
+void main()
+{
+	int i,j;
+	for(i=5;i>=1;i--)  //i=5 or j=1 increase  *****
+	                            
+								           
+	{
+		for(j=5;j>=1;j--)
+		{
+			printf("*");
+		}
+		printf("\n");
+	}
+}
